@@ -8,11 +8,11 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - name: Checkout PR 330
+      - name: Checkout PR 120
         uses: actions/checkout@v4
         with:
           repository: Z1ni/XGP-save-extractor
-          ref: refs/pull/330/head
+          ref: refs/pull/120/head
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -28,5 +28,5 @@ jobs:
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
-          name: xgp-save-extractor-pr-330
+          name: xgp-save-extractor-pr-120
           path: dist/xgp-save-extractor.exe
